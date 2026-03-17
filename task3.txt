@@ -1,0 +1,14 @@
+Script started on Tue Mar 17 16:52:44 2026
+[1m[7m%[27m[1m[0m                                                                                                                                                  [0m[27m[24m[Jharmonyomisakin@Harmonys-MacBook-Air project1 % [K[?2004h[7mg++ project1_task3.cpp fraction.cpp newfraction2.cp[27m[51D[27mg[27m+[27m+[27m [27mp[27mr[27mo[27mj[27me[27mc[27mt[27m1[27m_[27mt[27ma[27ms[27mk[27m3[27m.[27mc[27mp[27mp[27m [27mf[27mr[27ma[27mc[27mt[27mi[27mo[27mn[27m.[27mc[27mp[27mp[27m [27mn[27me[27mw[27mf[27mr[27ma[27mc[27mt[27mi[27mo[27mn[27m2[27m.[27mc[27mpp[?2004l
+[1m[7m%[27m[1m[0m                                                                                                                                                  [0m[27m[24m[Jharmonyomisakin@Harmonys-MacBook-Air project1 % [K[?2004h../a.out[?2004l
+f1 = 3/5
+f2 = 2/3
+
+Results:
+f1 + f2 = 19/15
+f1 - f2 = -1/15
+f1 * f2 = 6/15
+f1 / f2 = 9/10
+[1m[7m%[27m[1m[0m                                                                                                                                                  [0m[27m[24m[Jharmonyomisakin@Harmonys-MacBook-Air project1 % [K[?2004heexit[?2004l
+
+Script done on Tue Mar 17 16:53:19 2026
